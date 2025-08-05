@@ -1,4 +1,4 @@
-
+ioiu
 # 🤖 Aternos AFK Bot | بوت البقاء في سيرفر Aternos
 
 🚀 A powerful, customizable AFK bot for cracked Minecraft servers hosted on Aternos.  
